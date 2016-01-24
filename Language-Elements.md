@@ -4,7 +4,9 @@ Every item of every stack in Vitsy, at its base level, is represented as a signe
 
 # The Stack
 
+Each stack is defined by `ArrayList<Double>`. Every stack starts with 0 items and can only be added from by pushing to the stack. 
 
+Every stack is top-access only - all functions are relative to the top item unless you manipulate the stack to change that.
 
 # The Stack Stack
 
